@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff1f6">
+  <title>For My Love ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="floating-hearts" aria-hidden="true"></div>
+  <!-- Ganti file assets/background-music.mp3 dengan musik pilihanmu -->
+  <audio id="backgroundMusic" src="assets/Akad.mp3" loop preload="auto"></audio>
+  <button class="music-control" id="musicControl" type="button" aria-label="Putar musik" title="Putar / jeda musik">
+    <span id="musicIcon">▶</span><span id="musicLabel">Musik OFF</span>
+  </button>
+  <main class="app">
+    <section class="screen active" id="welcome">
+      <div class="tiny-label">A LITTLE SURPRISE FOR YOU</div>
+      <div class="envelope-wrap">
+        <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Buka amplop surat">
+          <div class="envelope-back"></div>
+          <div class="letter-peek"><span>For my<br>favorite person</span><b>♡</b></div>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+          <div class="seal">♡</div>
+        </div>
+      </div>
+      <p class="eyebrow">to the sweetest girl in my world</p>
+      <h1 class="hero-title">A letter made<br><em>just for you</em></h1>
+      <p class="muted">Ada sesuatu yang ingin aku sampaikan di hari spesialmu...</p>
+      <button class="button primary" id="openLetter">Buka suratmu <span>♡</span></button>
+      <div class="bottom-note">made with love, only for you</div>
+    </section>
+
+    <section class="screen" id="greeting">
+      <div class="tiny-label">TODAY IS YOUR DAY ♡</div>
+      <div class="cake-art" aria-label="Ilustrasi kue ulang tahun">
+        <div class="candles" id="candles"></div>
+        <div class="cake-top"></div><div class="cake-body"><span class="icing">♡　♡　♡</span></div>
+        <div class="cake-plate"></div>
+      </div>
+      <p class="eyebrow">the world became brighter</p>
+      <h1 class="hero-title">Happy 17th<br><em>Birthday, My Love!</em></h1>
+      <p class="message">Selamat ulang tahun yang ke-17, sayangku. Semoga di ulang tahunmu ini semua tentang cinta, impian dan harapan yang indah dapat terkabulkan. I love you so much! ♡</p>
+      <div class="quote">“Seventeen looks beautiful on you.”</div>
+      <button class="button primary next" data-next="memories">Lanjut <span>♡</span></button>
+    </section>
+
+    <section class="screen" id="memories">
+      <div class="tiny-label">OUR LITTLE WORLD</div>
+      <p class="eyebrow">every moment with you</p>
+      <h2 class="section-title">Our little<br><em>memories</em> 📸</h2>
+      <p class="muted">Beberapa potongan cerita yang selalu ingin aku simpan.</p>
+      <div class="photo-grid">
+        <figure class="polaroid tilt-left">
+          <img src="assets/memory-1.jpg" alt="Kenangan pertama" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="photo-placeholder">♡<small>Tambahkan foto 1</small></div>
+          <figcaption>one of my favorites</figcaption>
+        </figure>
+        <figure class="polaroid tilt-right">
+          <img src="assets/memory-2.jpg" alt="Kenangan kedua" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="photo-placeholder">♡<small>Tambahkan foto 2</small></div>
+          <figcaption>your lovely smile</figcaption>
+        </figure>
+        <figure class="polaroid tilt-right">
+          <img src="assets/memory-3.jpg" alt="Kenangan ketiga" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="photo-placeholder">♡<small>Tambahkan foto 3</small></div>
+          <figcaption>just us</figcaption>
+        </figure>
+        <figure class="polaroid tilt-left">
+          <img src="assets/memory-4.jpg" alt="Kenangan keempat" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="photo-placeholder">♡<small>Tambahkan foto 4</small></div>
+          <figcaption>my happy place</figcaption>
+        </figure>
+      </div>
+      <button class="button primary next" data-next="reasons">Ada lagi untukmu <span>♡</span></button>
+    </section>
+
+    <section class="screen" id="reasons">
+      <div class="tiny-label">A THOUSAND LITTLE THINGS</div>
+      <p class="eyebrow">if you ever wonder</p>
+      <h2 class="section-title">Reasons why<br><em>I love you</em> 💗</h2>
+      <p class="muted">Sebenarnya alasannya lebih banyak dari ini...</p>
+      <div class="reason-list">
+        <article class="reason"><span class="reason-icon">♡</span><div><b>Senyumanmu</b><p>Senyumanmu selalu punya cara tuk membuat hariku jadi lebih baik.</p></div></article>
+        <article class="reason"><span class="reason-icon">✿</span><div><b>Caramu menjadi dirimu</b><p>Aku suka semua hal kecil yang membuatmu menjadi kamu.</p></div></article>
+        <article class="reason"><span class="reason-icon">☁</span><div><b>Nyaman saat bersamamu</b><p>Bersamamu, hal sederhana pun rasanya jadi lebih istimewa.</p></div></article>
+        <article class="reason"><span class="reason-icon">♡</span><div><b>Kamu adalah kamu</b><p>Dan itu sudah lebih dari cukup untuk membuatku jatuh cinta.</p></div></article>
+      </div>
+      <button class="button primary next" data-next="letter">Baca surat dariku <span>♡</span></button>
+    </section>
+
+    <section class="screen" id="letter">
+      <div class="tiny-label">FROM THE BOTTOM OF MY HEART</div>
+      <div class="letter-card">
+        <div class="letter-decoration">♡　✿　♡</div>
+        <p class="eyebrow">my dearest love,</p>
+        <h2 class="section-title">A letter for<br><em>you</em> 💌</h2>
+        <div class="typed-letter" id="typedLetter"></div>
+        <div class="signature">With all my love,<br><em>Your favorite person ♡</em></div>
+      </div>
+      <button class="button primary next" data-next="surprise">Satu kejutan lagi <span>♡</span></button>
+    </section>
+
+    <section class="screen" id="surprise">
+      <div class="tiny-label">ONE LAST THING...</div>
+      <div class="gift" id="gift" role="button" tabindex="0" aria-label="Buka hadiah">🎁</div>
+      <p class="eyebrow">a little wish for you</p>
+      <h1 class="hero-title">Make a wish,<br><em>birthday girl!</em></h1>
+      <p class="message">Pejamkan mata sebentar, buat permohonan terbaikmu, lalu buka hadiah kecil ini. ✨</p>
+      <button class="button primary" id="openGift">Buka hadiah ♡</button>
+      <div class="gift-message hidden" id="giftMessage">
+        <div class="big-heart">♡</div>
+        <h2>You're my sweetest gift.</h2>
+        <p>Semoga di usia 17 ini kamu selalu dikelilingi hal baik, tumbuh menjadi versi dirimu yang paling bahagia, dan selalu tahu betapa berharganya kamu. Aku akan selalu mendukung mimpi-mimpimu. Happy birthday, my love! ♡</p>
+        <div class="signature">I love you, endlessly.</div>
+        <button class="button secondary" id="restart">Buka lagi dari awal ↻</button>
+      </div>
+      <div class="bottom-note">this little website is yours ♡</div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
